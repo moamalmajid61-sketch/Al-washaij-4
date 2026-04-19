@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>?????? ??????? ????????</title>
+    <style>
+        :root { --gold: #d4af37; --bg: #1a1a1a; --card: #262626; --text: #ffffff; }
+        body { font-family: 'Arial', sans-serif; background-color: var(--bg); color: var(--text); text-align: center; padding: 10px; margin: 0; }
+        .container { max-width: 900px; margin: auto; border: 2px solid var(--gold); padding: 15px; border-radius: 20px; background: var(--card); }
+        h1, h2, h3 { color: var(--gold); }
+        input, button { padding: 12px; margin: 5px; border-radius: 8px; border: 1px solid #444; font-size: 15px; }
+        input { width: 70%; background: #333; color: white; }
+        button { background-color: var(--gold); color: black; font-weight: bold; cursor: pointer; border: none; }
+        button:hover { background-color: white; }
+        
+        .section { margin-top: 25px; padding: 15px; border: 1px solid #444; border-radius: 15px; background: #2a2a2a; }
+        .pyramid-box { border: 2px solid var(--gold); margin: 10px auto; padding: 15px; width: 80%; border-radius: 10px; background: rgba(212, 175, 55, 0.05); }
+        
+        /* ???? ?????? */
+        .task-item { text-align: right; background: #333; padding: 10px; margin: 8px 0; border-radius: 8px; border-right: 4px solid var(--gold); display: flex; justify-content: space-between; align-items: center; }
+        .completed { text-decoration: line-through; opacity: 0.5; border-right-color: #555; }
+        .task-meta { font-size: 12px; color: var(--gold); display: block; margin-top: 5px; }
+        .check-btn { background: none; border: 1px solid var(--gold); color: var(--gold); padding: 4px 8px; font-size: 12px; }
+
+        .list-container { list-style: none; padding: 0; }
+        .members-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+        .member-tag { background: var(--gold); color: black; padding: 5px 10px; border-radius: 5px; font-weight: bold; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>??? ?????? ???????</h1>
+
+    <div class="section">
+        <h3>?? ????? ?????? ????? ????? ?????</h3>
+        <p>????? ????? ???? ????? ???? ????? ???????</p>
+        <input type="text" id="userNameInput" placeholder="???? ???? ???...">
+        <button onclick="accessSystem()">???? / ??? ?????</button>
+    </div>
+
+    <div id="personalSection" class="section" style="display:none;">
+        <h2>?? ???? ?????: <span id="currentUserName" style="color:white;"></span></h2>
+        <div class="pyramid-box">
+            <input type="number" id="memberAmount" placeholder="???? ???? ??????? ???????...">
+            <button onclick="addAmountToPersonal()">????? ???????</button>
+            <div id="personalList" style="margin
